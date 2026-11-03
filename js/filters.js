@@ -77,8 +77,10 @@ export const COUNTY_NAMES = {
   55079: "Milwaukee", 55081: "Monroe", 55083: "Oconto", 55085: "Oneida",
   55087: "Outagamie", 55089: "Ozaukee", 55091: "Pepin", 55093: "Pierce",
   55095: "Polk", 55097: "Portage", 55099: "Price", 55101: "Racine",
-  55103: "Richland", 55105: "Rock", 55107: "Rusk", 55109: "Sauk",
-  55111: "Sawyer", 55113: "Shawano", 55115: "Sheboygan", 55117: "St. Croix",
+  // NB: 55109 is St. Croix — Wisconsin FIPS codes treat "St." as "Saint",
+  // so St. Croix sorts between Rusk (55107) and Sauk (55111).
+  55103: "Richland", 55105: "Rock", 55107: "Rusk", 55109: "St. Croix",
+  55111: "Sauk", 55113: "Sawyer", 55115: "Shawano", 55117: "Sheboygan",
   55119: "Taylor", 55121: "Trempealeau", 55123: "Vernon", 55125: "Vilas",
   55127: "Walworth", 55129: "Washburn", 55131: "Washington", 55133: "Waukesha",
   55135: "Waupaca", 55137: "Waushara", 55139: "Winnebago", 55141: "Wood",
