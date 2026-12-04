@@ -115,6 +115,12 @@
   },
   {
     "integration": "nominal",
+    "level": "congressional district",
+    "year": 2026,
+    "month": "NOVEMBER"
+  },
+  {
+    "integration": "nominal",
     "level": "county",
     "year": 2000,
     "month": "APRIL"
@@ -388,6 +394,12 @@
     "level": "county",
     "year": 2026,
     "month": "AUGUST"
+  },
+  {
+    "integration": "nominal",
+    "level": "county",
+    "year": 2026,
+    "month": "NOVEMBER"
   },
   {
     "integration": "nominal",
@@ -673,6 +685,12 @@
   },
   {
     "integration": "nominal",
+    "level": "minor civil division",
+    "year": 2026,
+    "month": "NOVEMBER"
+  },
+  {
+    "integration": "nominal",
     "level": "municipality",
     "year": 2000,
     "month": "APRIL"
@@ -955,6 +973,12 @@
   },
   {
     "integration": "nominal",
+    "level": "municipality",
+    "year": 2026,
+    "month": "NOVEMBER"
+  },
+  {
+    "integration": "nominal",
     "level": "reporting unit",
     "year": 2016,
     "month": "APRIL"
@@ -1105,6 +1129,12 @@
   },
   {
     "integration": "nominal",
+    "level": "reporting unit",
+    "year": 2026,
+    "month": "NOVEMBER"
+  },
+  {
+    "integration": "nominal",
     "level": "state assembly district",
     "year": 2000,
     "month": "NOVEMBER"
@@ -1219,6 +1249,12 @@
   },
   {
     "integration": "nominal",
+    "level": "state assembly district",
+    "year": 2026,
+    "month": "NOVEMBER"
+  },
+  {
+    "integration": "nominal",
     "level": "state senate district",
     "year": 2000,
     "month": "NOVEMBER"
@@ -1330,6 +1366,12 @@
     "level": "state senate district",
     "year": 2026,
     "month": "AUGUST"
+  },
+  {
+    "integration": "nominal",
+    "level": "state senate district",
+    "year": 2026,
+    "month": "NOVEMBER"
   },
   {
     "integration": "spatial",
@@ -1474,6 +1516,12 @@
     "level": "congressional district",
     "year": 2026,
     "month": "AUGUST"
+  },
+  {
+    "integration": "spatial",
+    "level": "congressional district",
+    "year": 2026,
+    "month": "NOVEMBER"
   },
   {
     "integration": "spatial",
@@ -1753,6 +1801,12 @@
   },
   {
     "integration": "spatial",
+    "level": "county",
+    "year": 2026,
+    "month": "NOVEMBER"
+  },
+  {
+    "integration": "spatial",
     "level": "minor civil division",
     "year": 2016,
     "month": "APRIL"
@@ -1897,6 +1951,12 @@
   },
   {
     "integration": "spatial",
+    "level": "minor civil division",
+    "year": 2026,
+    "month": "NOVEMBER"
+  },
+  {
+    "integration": "spatial",
     "level": "municipality",
     "year": 2016,
     "month": "APRIL"
@@ -2041,6 +2101,12 @@
   },
   {
     "integration": "spatial",
+    "level": "municipality",
+    "year": 2026,
+    "month": "NOVEMBER"
+  },
+  {
+    "integration": "spatial",
     "level": "reporting unit",
     "year": 2016,
     "month": "APRIL"
@@ -2185,6 +2251,12 @@
   },
   {
     "integration": "spatial",
+    "level": "reporting unit",
+    "year": 2026,
+    "month": "NOVEMBER"
+  },
+  {
+    "integration": "spatial",
     "level": "state assembly district",
     "year": 2016,
     "month": "APRIL"
@@ -2329,6 +2401,12 @@
   },
   {
     "integration": "spatial",
+    "level": "state assembly district",
+    "year": 2026,
+    "month": "NOVEMBER"
+  },
+  {
+    "integration": "spatial",
     "level": "state senate district",
     "year": 2016,
     "month": "APRIL"
@@ -2470,5 +2548,11 @@
     "level": "state senate district",
     "year": 2026,
     "month": "AUGUST"
+  },
+  {
+    "integration": "spatial",
+    "level": "state senate district",
+    "year": 2026,
+    "month": "NOVEMBER"
   }
 ]

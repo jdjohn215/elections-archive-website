@@ -203,6 +203,11 @@ export function updateMap(map, { votes, geo, level }) {
     }
     rows.sort((a, b) => b.votes - a.votes);
     const total = rows.reduce((s, r) => s + r.votes, 0);
+    if (total === 0) {
+      anyNoData = true;
+      features.push({ type: "Feature", geometry, properties: { noData: 1 } });
+      continue;
+    }
     const [first, second] = rows;
     const margin = total > 0 ? ((first.votes - (second?.votes ?? 0)) / total) * 100 : 0;
     features.push({

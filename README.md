@@ -62,11 +62,18 @@ problem, but total repo size should stay well under the 1 GB soft limit.
 
 ## Regenerating data
 
-Run `write-geoparquet.R` in R, then regenerate metadata via `update-metadata.R` and refresh `data/`:
+For the November 2026 vintage, build the local sub-county geometry inputs,
+then regenerate nominal and spatial outputs from clean output directories:
 
 ```r
-source("write-geoparquet.R")   # rewrites election-results/
+source("build-november-2026-geometries.R")
+source("write-geoparquet.R")
+source("write-spatial-parquet.R")
 ```
 
-then rebuild `data/metadata.json` from the votes partition layout and
-re-copy `election-results/` into `data/`.
+Replace `data/votes/`, `data/votes-integrated/`, and `data/geo/` with the
+corresponding generated trees, then run `source("update-metadata.R")` last.
+The metadata script updates both `data/metadata.json` and
+`election-results/metadata.json`. Building into empty votes directories avoids
+leaving stale partitions: Arrow overwrites matching partitions but does not
+remove old ones.

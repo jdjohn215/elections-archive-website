@@ -320,7 +320,11 @@ export function setupFilters(metadata, onChange, initial = null) {
     }
   });
 
-  const state = initial ? { ...initial } : {};
+  const state = initial ? { ...initial } : {
+    year: 2026,
+    month: "NOVEMBER",
+    contest: "GENERAL!!GOVERNOR",
+  };
   state.integration ??= "nominal";
 
   function syncIntegrationRadios() {
